@@ -1,0 +1,39 @@
+{
+  "name": "julie-security-snap",
+  "version": "0.1.0",
+  "description": "Julie Security Network pre-trade contract risk insights in MetaMask: quarantine-until-certified status and technical risk score, shown separately, before you sign.",
+  "license": "MIT",
+  "author": "Julie Security Network (juliesecuritynetwork.com)",
+  "homepage": "https://juliesecuritynetwork.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/demetriusrjames-png/julie-metamask-snap.git"
+  },
+  "main": "dist/bundle.js",
+  "files": [
+    "dist/",
+    "images/icon.svg",
+    "snap.manifest.json"
+  ],
+  "scripts": {
+    "build": "mm-snap build",
+    "build:clean": "mm-snap build --clean",
+    "manifest": "mm-snap manifest --fix",
+    "serve": "mm-snap serve",
+    "watch": "mm-snap watch",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test \"dist-test/test/*.test.js\"",
+    "prepublishOnly": "npm run build && npm run manifest"
+  },
+  "dependencies": {
+    "@metamask/snaps-sdk": "13.0.1"
+  },
+  "devDependencies": {
+    "@metamask/snaps-cli": "^8.4.1",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

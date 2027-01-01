@@ -1,0 +1,26 @@
+{
+  "version": "0.1.0",
+  "description": "Pre-trade contract risk insight from Julie Security Network: quarantine-until-certified status and technical risk score, shown separately, before you sign. Read-only, no keys, no autopay.",
+  "proposedName": "Julie Security",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/demetriusrjames-png/julie-metamask-snap.git"
+  },
+  "source": {
+    "shasum": "AxF0UGSu4I2CgJfS2WPBF4FKKb6dDtfCiz7rSFuHlF0=",
+    "location": {
+      "npm": {
+        "filePath": "dist/bundle.js",
+        "packageName": "julie-security-snap",
+        "registry": "https://registry.npmjs.org/",
+        "iconPath": "images/icon.svg"
+      }
+    }
+  },
+  "initialPermissions": {
+    "endowment:transaction-insight": {},
+    "endowment:network-access": {}
+  },
+  "platformVersion": "13.0.1",
+  "manifestVersion": "0.1"
+}
